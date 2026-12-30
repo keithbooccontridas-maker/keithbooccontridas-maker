@@ -1,6 +1,6 @@
 <!-- ========================= BANNER ========================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f64f59&height=220&section=header&text=Keith%20Contridas&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=QA%20Engineer%20%7C%20Manual%20%26%20Automation%20Testing%20%7C%20Java%20%7C%20Selenium%20%7C%20REST%20Assured&descAlignY=58" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f64f59&height=220&section=header&text=Keith%20Contridas&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=QA%20Engineer%20%7C%20Manual%20and%20Automation%20Testing%20%7C%20Java%20%7C%20Selenium%20%7C%20REST%20Assured&descAlignY=58" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Keith Contridas</h1>
