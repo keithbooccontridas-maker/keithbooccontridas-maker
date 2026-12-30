@@ -4,7 +4,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Keith Contridas</h1>
-<h3 align="center">Software Tester | QA Automation Engineer (SDET)</h3>
+<h3 align="center">QA Engineer | Manual & Automation Testing</h3>
 
 <p align="center">
 Passionate about building reliable and scalable test automation frameworks.<br>
@@ -25,11 +25,11 @@ Focused on Java, Selenium, REST Assured, and continuous improvement in quality e
 
 ### 💼 Experience
 
-**Freelance Software Tester — uTest** *(October 2025 – Present)*
+**Freelance Software Tester — uTest** *(October 2022 – Present)*
 - Manual testing of web and mobile applications: writing and executing test cases, reporting defects, and validating bug fixes.
 - Exploratory testing and test reports, collaborating with global testing teams.
 
-**Freelance Software Tester — Test IO** *(November 2025 – Present)*
+**Freelance Software Tester — Test IO** *(November 2022 – Present)*
 - Manual testing of web and mobile applications: executing test cases, reporting defects, and verifying bug fixes.
 - Exploratory testing for functionality, usability, and overall quality with global testing teams.
 
