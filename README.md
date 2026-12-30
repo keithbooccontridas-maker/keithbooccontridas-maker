@@ -1,6 +1,6 @@
 <!-- ========================= BANNER ========================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f64f59&height=220&section=header&text=Keith%20Contridas&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SDET%20%7C%20Test%20Automation%20Engineer%20%7C%20Java%20%7C%20Selenium%20%7C%20REST%20Assured&descAlignY=58" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f64f59&height=220&section=header&text=Keith%20Contridas&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=QA%20Engineer%20%7C%20Manual%20%26%20Automation%20Testing%20%7C%20Java%20%7C%20Selenium%20%7C%20REST%20Assured&descAlignY=58" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Keith Contridas</h1>
@@ -15,11 +15,11 @@ Focused on Java, Selenium, REST Assured, and continuous improvement in quality e
 
 ### 👨‍💻 About Me
 - 📍 Based in the Philippines
-- 💼 Software Tester and QA Automation Engineer (SDET) with hands-on manual testing experience on web and mobile apps
+- 💼 QA Engineer (Manual & Automation Testing) with hands-on manual testing experience on web and mobile apps
 - ☕ Specialized in Java-based Test Automation
 - 🤖 Building UI Automation with Selenium + TestNG
 - 🌐 Developing API Automation with REST Assured
-- 🎯 Goal: Design enterprise-level automation frameworks and contribute to high-quality software delivery
+- 🎯 Goal: Grow as a QA Engineer who combines thorough manual testing with reliable automation to deliver high-quality software
 
 ---
 
@@ -129,7 +129,7 @@ BDD UI Test Automation framework for ParaBank (login, open account, transfer fun
 ---
 
 ### 🎯 Career Goal
-To become a skilled **Software Development Engineer in Test (SDET)** specializing in building scalable automation frameworks, API testing, CI/CD integration, and high-quality test infrastructure for modern applications.
+To grow as a skilled **QA Engineer** in both **manual and automation testing**, using exploratory and functional testing to find the issues that matter to users, and building reliable UI and API automation with CI/CD integration to help teams release high-quality software with confidence.
 
 ---
 
